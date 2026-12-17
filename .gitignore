@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Playwright generated files
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
